@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - My Portfolio </title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #f0f0f0;
+      color: #333;
+    }
+     /* ===== NAVIGATION BAR ===== */
+     nav {
+      background-color: #000;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      font-size: 26px;
+      font-weight: bold;
+      color: #e53935;
+      cursor: pointer;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 40px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #e53935;
+    }
+
+    header {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 50px 0;
+      font-size: 36px;
+      letter-spacing: 2px;
+    }
+
+    .about {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 100px;
+      background: #e5e5e5;
+    }
+
+    .about img {
+      border-radius: 50%;
+      width: 180px;
+      height: 180px;
+      margin-right: 40px;
+    }
+
+    .about-text {
+      max-width: 600px;
+    }
+
+    .about-text h2 {
+      color: #111;
+    }
+
+    .about-text p {
+      line-height: 1.6;
+    }
+
+    .resume-btn {
+      display: inline-block;
+      background: #e53935;
+      color: white;
+      padding: 10px 25px;
+      text-decoration: none;
+      margin-top: 20px;
+      border-radius: 5px;
+    }
+
+    .skills {
+      padding: 60px 100px;
+      display: flex;
+      justify-content: space-between;
+      background: #ddd;
+    }
+
+    .skills h3 {
+      text-align: center;
+    }
+
+    .skills-column {
+      width: 45%;
+    }
+
+    .skill-bar {
+      background: #999;
+      border-radius: 5px;
+      margin: 10px 0;
+    }
+
+    .skill-bar span {
+      display: block;
+      height: 10px;
+      background: #e53935;
+      border-radius: 5px;
+    }
+
+    /* Skill levels */
+    .html span { width: 90%; }
+    .css span { width: 80%; }
+    .java span { width: 75%; }
+    .javascript span { width: 85%; }
+    .angular span { width: 70%; }
+    .english span { width: 95%; }
+    .kannada span { width: 80%; }
+    .hindi span { width: 85%; }
+
+    .contact {
+      background: #000;
+      color: #fff;
+      padding: 60px 100px;
+      text-align: center;
+    }
+
+    .contact input, .contact textarea {
+      width: 60%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .contact button {
+      background: #e53935;
+      color: white;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .contact button:hover {
+      background: #b71c1c;
+    }
+
+    footer {
+      text-align: center;
+      background: #111;
+      color: #aaa;
+      padding: 15px 0;
+      font-size: 14px;
+    }
+
+    /* Smooth scrolling for navigation links */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* All sections visible on the same page */
+    .section {
+      display: block;
+    }
+
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      .about img {
+        margin: 0 0 20px 0;
+      }
+
+      .skills {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .skills-column {
+        width: 80%;
+      }
+
+      .contact input, .contact textarea {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">My Portfolio</div>
+    <ul>
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#bio">BIO</a></li>
+      <li><a href="#portfolio">PORTFOLIO</a></li>
+      <li><a href="#skills">SKILLS</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="section">
+    <header>
+      I BELIEVE IN<br>
+      EAT(); SLEEP(); CODE(); REPEAT();
+    </header>
+  </section>
+
+  <section id="bio" class="about section">
+    <img src="C:\Users\varag\Downloads\cropped_circle_image.png" alt="Profile Photo">
+    <div class="about-text">
+      <h2>V srikaran </h2>
+        <p>I am a passionate Engineer with a degree in Artificial Intelligence and Machine Learning. My fascination with technology began when I started my own blog — customizing web pages introduced me to HTML and CSS. That hands-on experience ignited my interest in programming and problem-solving, eventually steering me toward the world of AI and intelligent systems.</p>
+        <p>Recently, I completed my Master's degree in Artificial Intelligence and Machine Learning, where I gained hands-on experience in building predictive models, computer vision applications, and NLP-based systems. I possess strong knowledge of Python, Java, C++, HTML, CSS, and JavaScript, along with expertise in Data Structures and Algorithms. My key strengths include logical reasoning, analytical thinking, and goal-oriented planning.</p>
+        <p>I am currently seeking an opportunity to apply my AI and full-stack development skills to real-world challenges — creating impactful, data-driven, and scalable solutions that make a meaningful difference.</p>
+
+      <a href="#" class="resume-btn">Download My Resume</a>
+    </div>
+  </section>
+
+  <section id="portfolio" class="section">
+    <div style="padding: 60px 100px; background: #f9f9f9; text-align: center;">
+      <h2 style="color: #111; margin-bottom: 40px;">My Portfolio</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto;">
+        <div style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+          <h3 style="color: #e53935; margin-bottom: 15px;">AI Chatbot Project</h3>
+          <p>Built an intelligent chatbot using Python and NLP techniques for customer service automation.</p>
+        </div>
+        <div style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+          <h3 style="color: #e53935; margin-bottom: 15px;">E-commerce Website</h3>
+          <p>Developed a full-stack e-commerce platform using HTML, CSS, JavaScript, and backend technologies.</p>
+        </div>
+        <div style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+          <h3 style="color: #e53935; margin-bottom: 15px;">Data Visualization Dashboard</h3>
+          <p>Created interactive dashboards for data analysis using Python libraries and modern web technologies.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills section">
+    <div class="skills-column">
+      <h3>Technical Skills</h3>
+      <p>HTML</p>
+      <div class="skill-bar html"><span></span></div>
+      <p>CSS</p>
+      <div class="skill-bar css"><span></span></div>
+      <p>Java</p>
+      <div class="skill-bar java"><span></span></div>
+      <p>JavaScript</p>
+      <div class="skill-bar javascript"><span></span></div>
+      <p>Angular</p>
+      <div class="skill-bar angular"><span></span></div>
+    </div>
+
+    <div class="skills-column">
+      <h3>Languages</h3>
+      <p>English</p>
+      <div class="skill-bar english"><span></span></div>
+      <p>Kannada</p>
+      <div class="skill-bar kannada"><span></span></div>
+      <p>Hindi</p>
+      <div class="skill-bar hindi"><span></span></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact section">
+    <h2>Contact</h2>
+    <form>
+      <input type="text" placeholder="Enter your name" required><br>
+      <input type="email" placeholder="Enter your email" required><br>
+      <textarea rows="5" placeholder="Enter your message"></textarea><br>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 ProGrad 007 | All Rights Reserved
+  </footer>
+
+  <script>
+    // Navigation functionality for smooth scrolling
+    document.addEventListener('DOMContentLoaded', function() {
+      const navLinks = document.querySelectorAll('nav a');
+      
+      // Handle navigation clicks for smooth scrolling
+      navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          e.preventDefault();
+          
+          const targetId = this.getAttribute('href').substring(1);
+          const targetSection = document.getElementById(targetId);
+          
+          // Smooth scroll to target section
+          if (targetSection) {
+            targetSection.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+          
+          // Update active nav link styling
+          navLinks.forEach(navLink => {
+            navLink.style.color = 'white';
+          });
+          this.style.color = '#e53935';
+        });
+      });
+      
+      // Initialize with HOME link highlighted
+      const homeLink = document.querySelector('nav a[href="#home"]');
+      if (homeLink) {
+        homeLink.style.color = '#e53935';
+      }
+    });
+  </script>
+</body>
+</html>
